@@ -1,4 +1,4 @@
-# Welcome to the HoundCloud wiki!
+# Welcome to the [HoundCloud](https://hound-cloud.herokuapp.com/) wiki!
 
 Based off of [SoundCloud](https://soundcloud.com/).
 
