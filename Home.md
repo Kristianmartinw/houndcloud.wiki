@@ -1,6 +1,6 @@
 Welcome to the houndcloud wiki!
 
-Based off of SoundCloud.
+Based off of [SoundCloud](https://soundcloud.com/).
 
 HoundCloud an artist-first platform powered by a global community of artists and listeners showing off their dogs best barks, woofs, and howls.
 
