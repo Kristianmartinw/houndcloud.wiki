@@ -1,1 +1,1 @@
-Gunna put stuff in here too.
+![Schema Image](https://i.imgur.com/pcfNVcI.jpg)
