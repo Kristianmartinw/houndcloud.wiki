@@ -14,7 +14,7 @@ Get /user/:id
 
 # Songs
 
-Get /Breeds
+Get /breeds
 > Navigates the user to a Breed page (the genre of the barks/songs)
 
 Get /songs/:songId
