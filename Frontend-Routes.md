@@ -1,3 +1,5 @@
+# User Navigation
+
 Get /
 > Navigates the user to the Home page.
 
@@ -6,3 +8,15 @@ Get /signup
 
 Get /Login
 > Navigates the user to the Login page.
+
+Get /user/:id
+> Navigates the user to a specific users profile page.
+
+# Songs
+
+Get /Breeds
+> Navigates the user to a Breed page (the genre of the barks/songs)
+
+Get /songs/:songId
+> Navigates the user to the page of a specific song
+
